@@ -18,6 +18,7 @@ Spawns y 0-20 in desert biomes. When mined, they drop timeshift shards.
 
 # Util Blocks
 ## Crumblestone
+Is the bombable wall block. Is able to be blown-up regardless if the bombGriefing gamerule is on or off.
 ## Sword Stand
 ## Hookshot Target
 ## Ancient Capsule Machine
