@@ -1,15 +1,18 @@
-# Crumblestone
+# Natural
+## Molten Stone
+### Molten Ore
 
-# Molten Rock
-## Molten Ore
+## Timeshift Ore
 
-# Timeshift Ore
+# Building Blocks
+## Chests
+### Hylian Chest
 
-# Chests
-## Hylian Chest
-## Small Chest
-## Treasure Chest
+### Small Chest
 
-# Sword Stand
+### Treasure Chest
 
-# Ancient Capsule Machine
+# Util Blocks
+## Sword Stand
+## Hookshot Target
+## Ancient Capsule Machine
