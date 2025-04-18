@@ -20,4 +20,4 @@ Spawns y 0-20 in desert biomes. When mined, they drop timeshift shards.
 ## Sword Stand
 ## Hookshot Target
 ## Ancient Capsule Machine
-Found in Ancient Cities. Use special [coins](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Items#costume-coin) to roll for items in their respective loot pool.
+Found in Ancient Cities. Use special [coins](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Items#costume-coin)to roll for items in their respective loot pool.
