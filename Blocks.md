@@ -1,7 +1,7 @@
 # Natural
 ## Molten Stone
 ### Molten Ore
-https://media.essential.gg/ec60a511-6999-4c37-292a-7c9378acc600
+![image](https://github.com/user-attachments/assets/8581bee0-7f28-4f7e-a910-000abf6f39a8)
 ## Timeshift Ore
 
 # Building Blocks
