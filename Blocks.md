@@ -23,3 +23,4 @@ Is the bombable wall block. Is able to be blown-up regardless if the bombGriefin
 ## Hookshot Target
 ## Ancient Capsule Machine
 Found in Ancient Cities. Use special [coins](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Items#costume-coin) to roll for items in their respective loot pool.
+![image](https://github.com/user-attachments/assets/d3f5b86f-f40b-4ff4-9bde-5709ceaf7f9e)
