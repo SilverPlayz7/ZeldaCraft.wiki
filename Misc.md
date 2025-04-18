@@ -6,6 +6,6 @@ A rare spawn in Roofed Forest biomes
 ## Royal Tomb
 Found in Old Pine and Spruce Taigas at around y-28 (unfinished)
 
-![image](https://github.com/user-attachments/assets/a052a933-6313-4975-95e3-be41ee275ff4)
+![image](https://github.com/user-attachments/assets/4bc49dbf-7040-417c-aa8b-e401f83f7f4a)
 # Trades
 # Contract Quests
