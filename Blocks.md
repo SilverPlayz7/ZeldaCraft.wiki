@@ -17,6 +17,7 @@ Spawns y 0-20 in desert biomes. When mined, they drop timeshift shards.
 ### Treasure Chest
 
 # Util Blocks
+## Crumblestone
 ## Sword Stand
 ## Hookshot Target
 ## Ancient Capsule Machine
