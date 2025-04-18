@@ -3,12 +3,12 @@
 ## Fairy
 
 # Rupees
-![image](https://github.com/user-attachments/assets/d8e0fbdf-5407-47bc-ac58-a30116a2626e)
-![image](https://github.com/user-attachments/assets/0311b876-8628-4d9a-80c2-f5a6fd2642e4)
-![image](https://github.com/user-attachments/assets/8c72677e-f44d-4932-bf00-3f124e7f3d5d)
-![image](https://github.com/user-attachments/assets/de6481b2-5065-4e39-9637-1bbcb8c11d13)
-![image](https://github.com/user-attachments/assets/d4776241-e9d9-4f11-b4e4-95777abab261)
-![image](https://github.com/user-attachments/assets/bc99edcc-8f25-4f2e-b476-f8be73572e8d)
+![image](https://github.com/user-attachments/assets/3b0b6f31-19f0-4abb-a487-67b72a8b514e)
+![image](https://github.com/user-attachments/assets/5bcf3322-ff9b-4d23-bf43-a90df32bab72)
+![image](https://github.com/user-attachments/assets/1603e95a-a6c9-4142-9339-8b79b35d8226)
+![image](https://github.com/user-attachments/assets/ac9dd225-c805-4468-8b16-85229e2bc809)
+![image](https://github.com/user-attachments/assets/199aac35-351c-4e66-b969-238d72fd25e2)
+![image](https://github.com/user-attachments/assets/ac19c638-ddd0-4f71-9cec-107bd2211bbb)
 
 Dropped when killing a monster. Depending on the rarity or difficulty of the mob, the higher value of rupee will drop
 ### Green
