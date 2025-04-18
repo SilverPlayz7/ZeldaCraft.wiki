@@ -1,6 +1,7 @@
 # Natural
 ## Molten Stone
 ### Molten Ore
+Found in and around veins of molten stone, and smelts into molten scrap. Has a similar spawn weight to ancient debris
 ![image](https://github.com/user-attachments/assets/8581bee0-7f28-4f7e-a910-000abf6f39a8)
 ## Timeshift Ore
 
