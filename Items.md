@@ -27,3 +27,6 @@ Worth 300 rupees
 # Crafting Materials
 ## Upgrades
 ### Chain Spool
+
+# Capsule Coins
+## Used 
