@@ -31,7 +31,7 @@ Found inside the locked chest in the [Royal Tomb](https://github.com/SilverPlayz
 ### Chain Spool
 
 # Capsule Coins
-Used in the Ancient Capsule Machine to roll their loot-pools
+Used in the [Ancient Capsule Machine](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Blocks#ancient-capsule-machine)to roll their loot-pools
 ## Coin Pieces
 Will be found in suspicious sand and gravel. Use 4 pieces to craft the whole coin.
 ## Costume Coin
