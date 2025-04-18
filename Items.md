@@ -32,7 +32,7 @@ Worth 300 rupees
 Used in the Ancient Capsule Machine to roll their loot-pools
 ## Coin Pieces
 Will be found in suspicious sand and gravel. Use 4 pieces to craft the whole coin.
-## Costume
+## Costume Coin
 Has a loot-pool consisting of the armors from the mod
 * Armor of Time - 25%
 * Armor of Twilight - 25%
