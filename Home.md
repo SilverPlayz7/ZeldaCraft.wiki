@@ -2,5 +2,5 @@
 ### [Items](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Items)
 ### Equipment
 ### [Blocks](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Blocks)
-### Entities
+### [Entities](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Entities)
 ### Misc
