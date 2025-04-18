@@ -1,15 +1,15 @@
-### Crumblestone
+# Crumblestone
 
-### Molten Rock
+# Molten Rock
 ## Molten Ore
 
-### Timeshift Ore
+# Timeshift Ore
 
-###Chests
-##Hylian Chest
-##Small Chest
-##Treasure Chest
+# Chests
+## Hylian Chest
+## Small Chest
+## Treasure Chest
 
-###Sword Stand
+# Sword Stand
 
-###Ancient Capsule Machine
+# Ancient Capsule Machine
