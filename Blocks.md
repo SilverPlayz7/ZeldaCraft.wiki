@@ -1,5 +1,5 @@
 # Natural
-## Molten Stone
+## Mountain Rock
 Spawns in the Nether from y 0-10
 ### Molten Ore
 Found in and around veins of molten stone, and smelts into molten scrap. Has a similar spawn weight to ancient debris
