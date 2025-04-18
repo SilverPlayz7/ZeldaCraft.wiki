@@ -1,5 +1,5 @@
 # Passive
-## Happy Mask Salesman *unfinished*
+## Happy Mask Salesman
 Spawns anywhere during the day, with a spawn weight of 5
 
 Right-Click him to open his humble shop. To buy masks you must complete the contracts he gives you for the mask you want. The more contracts you complete, the more items he will have in stock!
