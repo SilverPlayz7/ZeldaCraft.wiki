@@ -1,1 +1,1 @@
-Welcome to the ZeldaCraft wiki!
+# Welcome to the ZeldaCraft wiki!
