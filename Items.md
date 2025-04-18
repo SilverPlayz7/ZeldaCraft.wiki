@@ -25,6 +25,8 @@ Worth 100 rupees
 Worth 300 rupees
 
 # Crafting Materials
+### Hylian Crest
+Found inside the locked chest in the [Royal Tomb](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Misc#royal-tomb)
 ## Upgrades
 ### Chain Spool
 
