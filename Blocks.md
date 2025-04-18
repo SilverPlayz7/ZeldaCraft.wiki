@@ -2,7 +2,7 @@
 ## Mountain Rock
 Spawns in the Nether from y 0-10
 ### Molten Ore
-Found in and around veins of molten stone, and smelts into molten scrap. Has a similar spawn weight to ancient debris
+Found in and around veins of mountain rock, and smelts into molten scrap. Has a similar spawn weight to ancient debris
 ![image](https://github.com/user-attachments/assets/8581bee0-7f28-4f7e-a910-000abf6f39a8)
 ## Timeshift Ore
 Spawns y 0-20 in desert biomes. When mined, they drop timeshift shards.
