@@ -29,4 +29,10 @@ Worth 300 rupees
 ### Chain Spool
 
 # Capsule Coins
-## Used 
+Used in the Ancient Capsule Machine to roll their loot-pools
+## Costume
+Has a loot-pool consisting of the armors from the mod
+* Armor of Time - 25%
+* Armor of Twilight - 25%
+* Armor of the Wind - 25%
+* Salvager Armor - 25%
