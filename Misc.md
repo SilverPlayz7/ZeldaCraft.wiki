@@ -1,3 +1,6 @@
 # Structures
+## Sword Shrine
+![2024-05-06_17 27 07](https://github.com/user-attachments/assets/5dced8e1-7f54-4c32-822e-8450ce28c5e0)
+## Royal Tomb
 # Trades
 # Contract Quests
