@@ -1,6 +1,7 @@
 # Weapons
 ## Melee
 ### Master Sword
+23 Attack Damage. 1.8 Attack Speed. Currently found in the [Sword Shrine](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Misc#sword-shrine) structure
 ### Unpowered Master Sword
 ### Goddess Sword
 ### Kokiri Sword
