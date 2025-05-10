@@ -5,6 +5,10 @@
 ### Unpowered Master Sword
 ### Goddess Sword
 ### Kokiri Sword
+The most basic sword in the mod and is a more speed oriented version of the iron sword; with 5 attack damage and 1.7 attack speed.
+
+<img src="https://github.com/user-attachments/assets/f362d96b-dec3-4213-80e6-6360f165d396" width=20% height=20%>
+
 ### Razor Sword
 ### Giant's Knife
 ### Biggoron Sword
