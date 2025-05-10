@@ -29,6 +29,7 @@ Worth 300 rupees
 Found inside the locked chest in the [Royal Tomb](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Misc#royal-tomb)
 ## Upgrades
 ### Chain Spool
+Allows you to upgrade the hookshot into the longshot in the smithing table
 
 # Capsule Coins
 Used in the [Ancient Capsule Machine](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Blocks#ancient-capsule-machine) to roll their loot-pools
