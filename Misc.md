@@ -2,7 +2,7 @@
 ## Sword Shrine
 A rare spawn in Roofed Forest biomes
 
-![image](https://github.com/user-attachments/assets/34148f92-8a30-414f-a134-69a89e85ff9a)
+![image](https://github.com/user-attachments/assets/e11b1d16-e8de-4153-a76d-f9629d805f0e)
 ## Royal Tomb
 A rare spawn found in Old Pine and Spruce Taigas underground, at around y-28
 
