@@ -23,6 +23,12 @@ The most basic sword in the mod and is a more speed oriented version of the iron
 ### Hookshot
 ### Longshot
 
+## Shields
+### New Hyrule Shield
+### Replica Hylian Shield
+### Hylian Shield
+### Mirror Shield 
+
 # Armor
 ## Armor of Time
 ### Different Colors
