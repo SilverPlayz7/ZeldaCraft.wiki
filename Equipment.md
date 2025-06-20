@@ -10,6 +10,10 @@ The most basic sword in the mod and is a more speed oriented version of the iron
 <img src="https://github.com/user-attachments/assets/f362d96b-dec3-4213-80e6-6360f165d396" width=20% height=20%>
 
 ### Razor Sword
+An upgrade from the Kokiri Sword, and with the improved blade, the Razor Sword deals 8 damage with each swing and has 1.75 attack speed. This is a good upgrade but after 100 swings it reverts back to the Kokiri Sword. If only you could make it permanent. 
+
+![image](https://github.com/user-attachments/assets/1375bfe0-4b50-4d4f-845d-3e24451007dc)
+
 ### Giant's Knife
 ### Biggoron Sword
 ### Lokomo Sword
