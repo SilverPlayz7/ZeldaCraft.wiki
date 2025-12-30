@@ -3,7 +3,9 @@
 ### Master Sword
 23 Attack Damage. 1.8 Attack Speed. Currently found in the [Sword Shrine](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Misc#sword-shrine) structure
 ### Unpowered Master Sword
+Unobtainable in survival
 ### Goddess Sword
+Unobtainable in survival
 ### Kokiri Sword
 The most basic sword in the mod and is a more speed oriented version of the iron sword; with 5 attack damage and 1.7 attack speed.
 
