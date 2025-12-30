@@ -30,6 +30,7 @@ An upgrade from the Kokiri Sword, and with the improved blade, the Razor Sword d
 ## Shields
 ### New Hyrule Shield
 ### Replica Hylian Shield
+A replica version of the Hylian Shield that is both easier to craft and able to be [bought from villagers](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Misc#replica-hylian-shield---expert-toolsmith), however, unlike the original, this one can break.
 ### Hylian Shield
 ### Mirror Shield 
 
