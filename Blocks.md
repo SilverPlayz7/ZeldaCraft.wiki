@@ -27,5 +27,5 @@ Found in Ancient Cities. Use special [coins](https://github.com/SilverPlayz7/Zel
 ## Doors
 ## Redstone
 ### Sheikah Link
-The main block used to wirelessly connect devices, like switches, to redstone. When placed, right-click it with an unlinked device to pair them (Shift right-click if you already paired the stack). When the linked device is activated it will cause its Sheikah link to emit a redstone signal.
+The main block used to wirelessly connect devices, like switches, to redstone. When placed, right-click it with an unlinked device to pair them (Shift right-click if you already paired the stack). The Sheikah Link will emit a redstone signal when its linked device is activated.
 ### Switches
