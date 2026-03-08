@@ -26,6 +26,8 @@ Allows you to display your prized swords. (Iffy when putting swords from other m
 Found in Ancient Cities. Use special [coins](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Items#costume-coin) to roll for items in their respective loot pool.
 ![image](https://github.com/user-attachments/assets/d3f5b86f-f40b-4ff4-9bde-5709ceaf7f9e)
 ## Doors
+### Dungeon Door
+### Big Dungeon Door
 ## Redstone
 ### Sheikah Link
 The main block used to wirelessly connect devices, like switches, to redstone. When placed, right-click it with an unlinked device to pair them (Shift right-click if you already paired the stack). The Sheikah Link will emit a redstone signal when its linked device is activated.
