@@ -20,6 +20,7 @@ Spawns y 0-20 in desert biomes. When mined, they drop timeshift shards.
 ## Crumblestone
 Is the bombable wall block. Is able to be blown-up regardless if the bombGriefing gamerule is on or off.
 ## Sword Stand
+Allows you to display your prized swords. (Iffy when putting swords from other mods in it for now)
 ## Hookshot Target
 ## Ancient Capsule Machine
 Found in Ancient Cities. Use special [coins](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Items#costume-coin) to roll for items in their respective loot pool.
