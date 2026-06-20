@@ -27,9 +27,15 @@ Worth 300 rupees
 # Crafting Materials
 ### Hylian Crest
 Found inside the locked chest in the [Royal Tomb](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Misc#royal-tomb)
+### Pure Metals
+Azurine, Crimsonine, and Aquanine are all obtained by mining their respective ore, all spawning in the range y0 to y-20.
+### Song Core
 ## Upgrades
 ### Chain Spool
 Allows you to upgrade the hookshot into the longshot in the smithing table
+### Pure Alloy
+### Phantom Hourglass
+### Spirit of the Lokomo
 
 # Capsule Coins
 Used in the [Ancient Capsule Machine](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Blocks#ancient-capsule-machine) to roll their loot-pools
