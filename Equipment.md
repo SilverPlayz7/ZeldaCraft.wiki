@@ -18,6 +18,10 @@ An upgrade from the Kokiri Sword, and with the improved blade, the Razor Sword d
 
 ### Giant's Knife
 ### Biggoron Sword
+### Recruit's Sword
+### Phantom Sword
+<img width="30%" height="30%" alt="Phantom Sword Crafting Recipie" src="https://github.com/user-attachments/assets/1f2ba139-4ddf-4efb-b6f0-5ee62c940330" />
+
 ### Lokomo Sword
 ### Demon Tribe Sword
 Unobtainable in survival
