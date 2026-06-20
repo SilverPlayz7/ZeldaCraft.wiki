@@ -7,6 +7,9 @@ Found in and around veins of mountain rock, and smelts into molten scrap. Has a 
 ## Timeshift Ore
 Spawns y 0-20 in desert biomes. When mined, they drop timeshift shards.
 ![image](https://github.com/user-attachments/assets/98c770a3-72f6-40f7-b2ac-cc696d548f98)
+## Pure Metal Ores
+Spawns y -20-0 with the biome they generate in being shown below, they drop their respective pure metal when mined.
+<img width="1920" height="1080" alt="2026-06-20_11 38 33" src="https://github.com/user-attachments/assets/bf8725be-d1f2-4ea7-bfdd-e54d2a770565" />
 
 # Building Blocks
 ## Chests
