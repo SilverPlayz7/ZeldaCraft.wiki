@@ -28,7 +28,7 @@ Worth 300 rupees
 ### Hylian Crest
 Found inside the locked chest in the [Royal Tomb](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Misc#royal-tomb)
 ### Pure Metals
-Azurine, Crimsonine, and Aquanine are all obtained by mining their respective ore.
+Azurine, Crimsonine, and Aquanine are all obtained by mining their [respective ore](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Blocks#pure-metal-ores).
 ### Song Core
 ## Upgrades
 ### Chain Spool
