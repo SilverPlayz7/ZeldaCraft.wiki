@@ -34,10 +34,10 @@ Azurine, Crimsonine, and Aquanine are all obtained by mining their respective or
 ### Chain Spool
 Allows you to upgrade the hookshot into the longshot in the smithing table
 ### Pure Alloy
-<img width="30%" height="30%" alt="Screenshot 2026-06-20 113124" src="https://github.com/user-attachments/assets/2e3e3af6-82ed-4e92-9b15-5cb906c6fe6c" />
+<img width="30%" height="30%" alt="Crafting recipe for pure alloy" src="https://github.com/user-attachments/assets/2e3e3af6-82ed-4e92-9b15-5cb906c6fe6c" />
 
 ### Phantom Hourglass
-<img width="30%" height="30%" alt="Screenshot 2026-06-20 113210" src="https://github.com/user-attachments/assets/5cb3adf3-ec53-40e1-9c43-9d3685e646bb" />
+<img width="30%" height="30%" alt="Crafting recipe for the Phantom Hourglass" src="https://github.com/user-attachments/assets/5cb3adf3-ec53-40e1-9c43-9d3685e646bb" />
 
 ### Spirit of the Lokomo
 
