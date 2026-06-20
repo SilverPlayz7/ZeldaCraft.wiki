@@ -26,6 +26,7 @@ Is the bombable wall block. Is able to be blown-up regardless if the bombGriefin
 ## Sword Stand
 Allows you to display your prized swords. (Iffy when putting swords from other mods in it for now)
 ## Hookshot Target
+A block, other than a wooden block, that is designed for hookshot/longshot to attach to. When the config is changed, this is the only block the hookshot/longshot can attach to.
 ## Ancient Capsule Machine
 Found in Ancient Cities. Use special [coins](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Items#costume-coin) to roll for items in their respective loot pool.
 ![image](https://github.com/user-attachments/assets/d3f5b86f-f40b-4ff4-9bde-5709ceaf7f9e)
