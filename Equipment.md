@@ -20,6 +20,7 @@ An upgrade from the Kokiri Sword, and with the improved blade, the Razor Sword d
 ### Biggoron Sword
 ### Recruit's Sword
 ### Phantom Sword
+An upgrade to the Recruit's Sword made through the combination of [pure alloy](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Items#pure-alloy) and the [Phantom Hourglass](https://github.com/SilverPlayz7/ZeldaCraft/wiki/Items#phantom-hourglass) in a smithing table
 <img width="30%" height="30%" alt="Phantom Sword Crafting Recipie" src="https://github.com/user-attachments/assets/1f2ba139-4ddf-4efb-b6f0-5ee62c940330" />
 
 ### Lokomo Sword
